@@ -7,6 +7,6 @@ Portfólio profissional de Pedro Yuri Silva Farias, profissional do futsal e fut
 - Vice-campeão nacional da Taça Brasil de Futsal Sub-15 (2025) pelo Campestre
 - Campeão da UEFA Cup Sub-15
 
-O site é um único arquivo `index.html`, sem dependências de build. Para publicar, basta ativar o GitHub Pages na branch `main`.
+O site é HTML, CSS e JavaScript em um único `index.html`, com fotos e logos na pasta `assets/`. Sem dependências de build; publicado via GitHub Pages a partir da branch `main`.
 
 Portfólio criado por João Batista Almeida.
