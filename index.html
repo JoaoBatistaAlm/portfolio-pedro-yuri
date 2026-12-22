@@ -427,12 +427,15 @@ nav ul a{transition:scale .3s ease, color .3s ease}
 .musica .fonte b{color:var(--ink)}
 .musica .btn{margin-top:26px}
 
-/* Marca de autoria de quem fez o portfólio */
-footer .wrap{align-items:center}
+/* Marca do site, centralizada no fim da página */
+footer .wrap{flex-direction:column;align-items:center;text-align:center;gap:6px}
+footer .assinatura{margin-top:14px}
 .assinatura{
-  font-size:13px;font-weight:600;letter-spacing:.04em;
-  color:var(--ink-soft);opacity:.75;white-space:nowrap;
+  display:inline-flex;align-items:center;gap:6px;
+  font-size:12.5px;font-weight:500;letter-spacing:.02em;
+  color:var(--ink-soft);opacity:.7;white-space:nowrap;text-decoration:none;
 }
+.assinatura:hover{opacity:1;text-decoration:underline;text-underline-offset:3px}
 </style>
 </head>
 <body>
@@ -481,7 +484,7 @@ footer .wrap{align-items:center}
 
   <div class="stats">
     <div class="wrap">
-      <div class="stat"><div class="n">17<span>×</span></div><div class="l">títulos de campeão entre futsal, fut7 e campo</div></div>
+      <div class="stat"><div class="n">18<span>×</span></div><div class="l">títulos de campeão entre futsal, fut7 e campo</div></div>
       <div class="stat"><div class="n">4</div><div class="l">vice-campeonatos, incluindo um nacional</div></div>
       <div class="stat"><div class="n">5</div><div class="l">clubes e escolas na trajetória até aqui</div></div>
       <div class="stat"><div class="n">Sub-10<span>→</span>17</div><div class="l">categorias trabalhadas, da iniciação à base</div></div>
@@ -563,7 +566,7 @@ footer .wrap{align-items:center}
         <div class="tl-logo"><img src="assets/logo-treze.png" alt="Escudo do Treze Futebol Clube"></div>
         <div class="body">
           <h3>Do Academy para as categorias de base do Treze <span class="badge">Atual · Sub-17</span></h3>
-          <p>O passo mais importante da trajetória: sair do Academy e ingressar nas categorias de base do Treze Futebol Clube. Uma evolução construída dentro do próprio clube, que hoje o coloca como auxiliar técnico da categoria Sub-17 — e já rendeu títulos no fut7 e o vice-campeonato paraibano Sub-15 em 2026.</p>
+          <p>O passo mais importante da trajetória: sair do Academy e ingressar nas categorias de base do Treze Futebol Clube. Uma evolução construída dentro do próprio clube, que hoje o coloca como auxiliar técnico da categoria Sub-17 — e já rendeu títulos no fut7, o título da Treze Cup Sub-15 e o vice-campeonato paraibano Sub-15 em 2026.</p>
         </div>
       </div>
       <div class="tl-item">
@@ -638,11 +641,12 @@ footer .wrap{align-items:center}
       <div class="club">
         <div class="club-head">
           <div class="tl-logo"><img src="assets/logo-treze.png" alt="Escudo do Treze Futebol Clube"></div>
-          <div><h3>Treze</h3><p class="count">3 títulos de campeão</p></div>
+          <div><h3>Treze</h3><p class="count">4 títulos de campeão</p></div>
         </div>
         <ul>
           <li><b>Arena Cup Sub-12 — Fut7</b><span class="yr">2025</span></li>
           <li><b>Nossa Liga Campinense Sub-11 — Fut7</b><span class="yr">2026</span></li>
+          <li><b>Treze Cup Sub-15</b><span class="yr">2026</span></li>
           <li><b>Treze Academy Fut7</b><span class="yr">2024</span></li>
         </ul>
       </div>
@@ -772,8 +776,8 @@ footer .wrap{align-items:center}
         <figcaption>Campeão da Treze Cup 2026, com o troféu Sub-15.</figcaption>
       </figure>
       <figure>
-        <img src="assets/treze-cup-2026-medalha.jpg" alt="Pedro Yuri com a medalha de campeão da Treze Cup 2026 ao lado de companheiro de comissão do Treze" data-zoom>
-        <figcaption>Medalha no peito na Treze Cup 2026, pelo Treze.</figcaption>
+        <img src="assets/treze-cup-2026-medalha.jpg" alt="Pedro Yuri com a medalha de campeão da Treze Cup 2026 ao lado do professor Saulo" data-zoom>
+        <figcaption>Registro de medalha com professor Saulo.</figcaption>
       </figure>
       <figure>
         <img src="assets/queimadense-trofeu.jpg" alt="Pedro Yuri de vermelho com atletas da Queimadense e o troféu do Torneio de Base Gold" data-zoom>
@@ -820,7 +824,7 @@ footer .wrap{align-items:center}
   <div class="wrap">
     <span>Pedro Yuri Silva Farias · Campina Grande, PB</span>
     <span>Futsal e futebol de base, desde 2023.</span>
-    <span class="assinatura">João Batista Almeida © 2026</span>
+    <a class="assinatura" href="https://www.linkedin.com/in/joao-batista-almeida-b74069352/" target="_blank" rel="noopener" title="LinkedIn de João Batista Almeida"><svg viewBox="0 0 24 24" width="13" height="13" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg>João Batista Almeida © 2027</a>
   </div>
 </footer>
 
