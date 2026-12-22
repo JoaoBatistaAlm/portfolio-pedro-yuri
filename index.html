@@ -71,8 +71,9 @@ nav{
   border-bottom:1px solid var(--line);
 }
 nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:56px}
-nav .brand{display:inline-flex;align-items:center;font-weight:800;letter-spacing:.02em;text-decoration:none;font-size:16px;white-space:nowrap}
+nav .brand{display:inline-flex;flex-direction:column;align-items:flex-start;justify-content:center;line-height:1.15;font-weight:800;letter-spacing:.02em;text-decoration:none;font-size:16px;white-space:nowrap}
 nav .brand-name span{color:var(--accent)}
+nav .brand-role{font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-ink)}
 nav ul{display:flex;gap:4px;list-style:none;flex-wrap:wrap;justify-content:flex-end}
 nav ul a{
   display:inline-flex;align-items:center;min-height:40px;padding:0 10px;
@@ -299,7 +300,7 @@ p + p{margin-top:16px}
   .person .duo img{aspect-ratio:3/3.6}
 }
 
-.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 .gallery figure img{width:100%;aspect-ratio:3/3.4;object-fit:cover;border-radius:14px;cursor:zoom-in}
 .gallery figcaption{margin-top:8px;font-size:13px;color:var(--ink-soft);line-height:1.45}
 @media (max-width:820px){.gallery{grid-template-columns:1fr 1fr}}
@@ -426,17 +427,11 @@ nav ul a{transition:scale .3s ease, color .3s ease}
 .musica .fonte b{color:var(--ink)}
 .musica .btn{margin-top:26px}
 
-/* Assinatura discreta de quem fez o portfólio */
+/* Marca de autoria de quem fez o portfólio */
 footer .wrap{align-items:center}
 .assinatura{
-  display:inline-flex;flex-direction:column;align-items:center;gap:1px;
-  border:1px solid var(--line);border-radius:999px;background:var(--card);
-  padding:8px 20px 10px;transform:rotate(-2deg);
-}
-.assinatura span{font-size:10px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--ink-soft)}
-.assinatura strong{
-  font-family:"Lora",Georgia,serif;font-style:italic;font-weight:600;
-  font-size:18px;line-height:1.2;color:var(--accent-ink);
+  font-size:13px;font-weight:600;letter-spacing:.04em;
+  color:var(--ink-soft);opacity:.75;white-space:nowrap;
 }
 </style>
 </head>
@@ -444,7 +439,7 @@ footer .wrap{align-items:center}
 
 <nav>
   <div class="wrap">
-    <a class="brand" href="#topo"><span class="brand-name">Pedro Yuri Silva Farias<span>.</span></span></a>
+    <a class="brand" href="#topo"><span class="brand-name">Pedro Yuri Silva Farias<span>.</span></span><span class="brand-role">— Auxiliar técnico</span></a>
     <ul>
       <li><a href="#sobre">Sobre</a></li>
       <li><a href="#trajetoria">Trajetória</a></li>
@@ -459,7 +454,7 @@ footer .wrap{align-items:center}
   <div class="wrap">
     <div class="hero-grid">
       <div>
-        <p class="role">Futsal e futebol de base · Campina Grande, PB</p>
+        <p class="role">Auxiliar técnico · Futsal e futebol de base · Campina Grande, PB</p>
         <h1>Pedro <em>Yuri</em></h1>
         <p class="quote">“Não se trata apenas de formar atletas, mas de contribuir para formar pessoas através do esporte.”</p>
         <div class="meta">
@@ -555,20 +550,20 @@ footer .wrap{align-items:center}
           <p>Em 2024, ingressou na equipe do Perilima, somando mais uma experiência no futebol de base campinense. Hoje não faz mais parte da equipe, mas guarda o período como parte importante da formação.</p>
         </div>
       </div>
-      <div class="tl-item highlight">
-        <div class="when">O salto</div>
-        <div class="tl-logo"><img src="assets/logo-treze.png" alt="Escudo do Treze Futebol Clube"></div>
-        <div class="body">
-          <h3>Do Academy para as categorias de base do Treze <span class="badge">Atual · Sub-17</span></h3>
-          <p>O passo mais importante da trajetória: sair do Academy e ingressar nas categorias de base do Treze Futebol Clube. Uma evolução construída dentro do próprio clube, que hoje o coloca como auxiliar técnico da categoria Sub-17 — e já rendeu títulos no fut7 e o vice-campeonato paraibano Sub-15 em 2026.</p>
-        </div>
-      </div>
       <div class="tl-item">
         <div class="when">2024–2026</div>
         <div class="tl-logo"><img src="assets/logo-queimadense.png" alt="Escudo da Sociedade Esportiva Queimadense"></div>
         <div class="body">
           <h3>Queimadense</h3>
           <p>Na Queimadense, viveu um ciclo vitorioso: tricampeão da Copa Paraíba Sub-15 (2024, 2025 e 2026), campeão da Taça Luisinho Bola Cheia e do Torneio de Base Gold, em Santa Cruz do Capibaribe, além do vice-campeonato paraibano Sub-17 em 2026.</p>
+        </div>
+      </div>
+      <div class="tl-item highlight">
+        <div class="when">O salto</div>
+        <div class="tl-logo"><img src="assets/logo-treze.png" alt="Escudo do Treze Futebol Clube"></div>
+        <div class="body">
+          <h3>Do Academy para as categorias de base do Treze <span class="badge">Atual · Sub-17</span></h3>
+          <p>O passo mais importante da trajetória: sair do Academy e ingressar nas categorias de base do Treze Futebol Clube. Uma evolução construída dentro do próprio clube, que hoje o coloca como auxiliar técnico da categoria Sub-17 — e já rendeu títulos no fut7 e o vice-campeonato paraibano Sub-15 em 2026.</p>
         </div>
       </div>
       <div class="tl-item">
@@ -773,6 +768,14 @@ footer .wrap{align-items:center}
     <div class="sec-head"><span class="num">05</span><h2>Registros</h2></div>
     <div class="gallery">
       <figure>
+        <img src="assets/treze-cup-2026-trofeu.jpg" alt="Pedro Yuri segurando o troféu de campeão Sub-15 da Treze Cup 2026" data-zoom>
+        <figcaption>Campeão da Treze Cup 2026, com o troféu Sub-15.</figcaption>
+      </figure>
+      <figure>
+        <img src="assets/treze-cup-2026-medalha.jpg" alt="Pedro Yuri com a medalha de campeão da Treze Cup 2026 ao lado de companheiro de comissão do Treze" data-zoom>
+        <figcaption>Medalha no peito na Treze Cup 2026, pelo Treze.</figcaption>
+      </figure>
+      <figure>
         <img src="assets/queimadense-trofeu.jpg" alt="Pedro Yuri de vermelho com atletas da Queimadense e o troféu do Torneio de Base Gold" data-zoom>
         <figcaption>Queimadense, com o troféu do Torneio de Base Gold Sub-15.</figcaption>
       </figure>
@@ -817,7 +820,7 @@ footer .wrap{align-items:center}
   <div class="wrap">
     <span>Pedro Yuri Silva Farias · Campina Grande, PB</span>
     <span>Futsal e futebol de base, desde 2023.</span>
-    <span class="assinatura"><span>Portfólio criado por</span><strong>João Batista Almeida</strong></span>
+    <span class="assinatura">João Batista Almeida © 2026</span>
   </div>
 </footer>
 
